@@ -1,0 +1,26 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.dSYM/
+a.out
+
+# Local I/O and debug files
+input.txt
+output.txt
+error.txt
+
+# Competitive Programming Helper (CPH)
+.cph/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
